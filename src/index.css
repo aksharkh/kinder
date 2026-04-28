@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Comic Sans MS", "Chalkboard SE", "Comic Neue", sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: #fdf4ff; /* fuchsia-50 */
+  color: #4a044e; /* fuchsia-900 */
+}
+
+input, select {
+  @apply w-full px-5 py-4 bg-white border-2 border-pink-200 rounded-2xl focus:outline-none focus:border-pink-500 focus:ring-4 focus:ring-pink-200 text-slate-800 placeholder-slate-400 transition-all text-lg;
+}
+
+label {
+  @apply block text-lg font-bold text-fuchsia-800 mb-2;
+}
